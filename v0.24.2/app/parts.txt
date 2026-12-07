@@ -1,0 +1,3 @@
+photocraft-parts 1
+photocraft-web-2ffe2a8aca5f7323.part-aa
+photocraft-web-2ffe2a8aca5f7323.part-ab
